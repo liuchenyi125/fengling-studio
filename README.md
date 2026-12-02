@@ -45,6 +45,10 @@
 - [提示歌词包含版权内容](https://gnmusic.cn/help/suno-lyrics-copyright/)
 - [Suno 可以商用吗、版权归谁](https://gnmusic.cn/help/suno-commercial-use/)
 
+**Suno 入门**
+- [Suno 官网哪个是真的、官方入口在哪](https://gnmusic.cn/help/suno-official-site/)
+- [Suno 免费版和付费版有什么区别](https://gnmusic.cn/help/suno-free-vs-paid/)
+
 全部文章见 [帮助中心](https://gnmusic.cn/help/)，更多问答见 [FAQ](https://gnmusic.cn/faq/)。
 
 ## 不要混淆
