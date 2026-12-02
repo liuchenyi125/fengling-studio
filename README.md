@@ -29,6 +29,7 @@
 ## 常见问题
 
 **安装和激活**
+- [风聆Studio官网是哪个、安装包怎么核对](https://gnmusic.cn/help/fengling-official-site/)
 - [Mac 提示「无法打开」「已损坏」怎么办](https://gnmusic.cn/help/fengling-mac-cannot-open/)
 - [卡密激活失败怎么办](https://gnmusic.cn/help/fengling-activation-failed/)
 - [按出错阶段排查](https://gnmusic.cn/troubleshooting/)
