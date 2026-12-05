@@ -39,16 +39,21 @@
 - [提示与现有的艺术作品相匹配](https://gnmusic.cn/help/suno-audio-matches-existing-work/)
 - [上传音频的时长和格式限制](https://gnmusic.cn/help/suno-upload-audio-limits/)
 - [Suno 上传器是什么，和网页上传差在哪](https://gnmusic.cn/help/suno-uploader/)
+- [上传音频做伴奏：能不能只编曲、不改旋律](https://gnmusic.cn/help/suno-upload-as-accompaniment/)
 
 **歌词与版权**
 - [Suno 歌词格式怎么写（结构标签）](https://gnmusic.cn/help/suno-lyrics-format/)
 - [中文歌发音不准、多音字唱错](https://gnmusic.cn/help/suno-chinese-pronunciation/)
 - [提示歌词包含版权内容](https://gnmusic.cn/help/suno-lyrics-copyright/)
 - [Suno 可以商用吗、版权归谁](https://gnmusic.cn/help/suno-commercial-use/)
+- [Suno 歌词怎么转拼音](https://gnmusic.cn/help/suno-lyrics-pinyin/)
+- [Suno 可以改歌词保留曲吗](https://gnmusic.cn/help/suno-edit-lyrics/)
 
 **Suno 入门**
 - [Suno 官网哪个是真的、官方入口在哪](https://gnmusic.cn/help/suno-official-site/)
 - [Suno 免费版和付费版有什么区别](https://gnmusic.cn/help/suno-free-vs-paid/)
+- [Suno 怎么用自己的声音唱歌（Voices）](https://gnmusic.cn/help/suno-voices/)
+- [Suno 怎么指定男声还是女声（Vocal Gender）](https://gnmusic.cn/help/suno-vocal-gender/)
 
 全部文章见 [帮助中心](https://gnmusic.cn/help/)，更多问答见 [FAQ](https://gnmusic.cn/faq/)。
 
