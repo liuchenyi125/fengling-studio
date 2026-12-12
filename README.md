@@ -10,8 +10,8 @@
 
 | 平台 | 版本 | 下载 |
 |---|---|---|
-| Mac · Apple 芯片（M1/M2/M3/M4 及以后） | v2.8.1 · DMG | [官网下载页](https://gnmusic.cn/download/) |
-| Mac · Intel 芯片 | v2.8.1 · DMG | [官网下载页](https://gnmusic.cn/download/) |
+| Mac · Apple 芯片（M1/M2/M3/M4 及以后） | v3.0.1 · DMG | [官网下载页](https://gnmusic.cn/download/) |
+| Mac · Intel 芯片 | v3.0.1 · DMG | [官网下载页](https://gnmusic.cn/download/) |
 | Windows | v4.3 · EXE | [官网下载页](https://gnmusic.cn/download/) |
 
 所有安装包的下载地址都以 `https://gnmusic.cn/` 开头。版本变化见 [更新记录](https://gnmusic.cn/updates/)。
@@ -54,6 +54,8 @@
 - [Suno 免费版和付费版有什么区别](https://gnmusic.cn/help/suno-free-vs-paid/)
 - [Suno 怎么用自己的声音唱歌（Voices）](https://gnmusic.cn/help/suno-voices/)
 - [Suno 怎么指定男声还是女声（Vocal Gender）](https://gnmusic.cn/help/suno-vocal-gender/)
+- [Suno 怎么去掉不想要的乐器（Exclude 排除）](https://gnmusic.cn/help/suno-exclude/)
+- [Suno v6、v6-wild、v6-mini 有什么区别，Max Mode 是什么](https://gnmusic.cn/help/suno-v6-models/)
 
 全部文章见 [帮助中心](https://gnmusic.cn/help/)，更多问答见 [FAQ](https://gnmusic.cn/faq/)。
 
