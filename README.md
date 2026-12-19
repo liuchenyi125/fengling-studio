@@ -41,6 +41,7 @@
 - [按出错阶段排查](https://gnmusic.cn/troubleshooting/)
 
 **Suno 上传**
+- [Suno 助手是什么：上传助手、登录助手、歌词助手各管什么](https://gnmusic.cn/help/suno-assistant/)
 - [Suno 上传音频失败、上传不上去](https://gnmusic.cn/help/suno-upload-failed/)
 - [提示与现有的艺术作品相匹配](https://gnmusic.cn/help/suno-audio-matches-existing-work/)
 - [上传音频的时长和格式限制](https://gnmusic.cn/help/suno-upload-audio-limits/)
