@@ -45,7 +45,7 @@
 - [Suno 上传音频失败、上传不上去](https://gnmusic.cn/help/suno-upload-failed/)
 - [提示与现有的艺术作品相匹配](https://gnmusic.cn/help/suno-audio-matches-existing-work/)
 - [上传音频的时长和格式限制](https://gnmusic.cn/help/suno-upload-audio-limits/)
-- [Suno 上传器是什么，和网页上传差在哪](https://gnmusic.cn/help/suno-uploader/)
+- [Suno 上传工具、上传器、上传助手是什么，和网页上传差在哪](https://gnmusic.cn/help/suno-uploader/)
 - [上传音频做伴奏：能不能只编曲、不改旋律](https://gnmusic.cn/help/suno-upload-as-accompaniment/)
 
 **歌词与版权**
