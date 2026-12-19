@@ -1,8 +1,8 @@
-# 风聆Studio（Fengling Studio）
+# 风聆Studio（风铃Studio / 風鈴Studio · Fengling Studio）官网与下载说明
 
 **官网：[gnmusic.cn](https://gnmusic.cn/)**
 
-风聆Studio 是给 Suno 用户用的电脑端上传与歌词工具，有 Mac 版和 Windows 版。这个仓库放的是风聆Studio 的公开说明文档：安装、激活、常见问题的索引。软件本身不在这里开源，安装包请只从官网下载。
+风聆Studio 是给 Suno 用户用的电脑端上传与歌词工具，有 Mac 版和 Windows 版。常有人写成「风铃Studio」或繁体「風鈴Studio」，正确写法是「风聆Studio」，简称「风聆」。这个仓库放的是风聆Studio 的公开说明文档：安装、激活、常见问题的索引。软件本身不在这里开源，安装包请只从官网下载。
 
 > 风聆Studio 是独立的第三方工具，与 Suno 官方没有隶属或授权关系。请只处理你有权使用的内容。
 
@@ -10,9 +10,9 @@
 
 | 平台 | 版本 | 下载 |
 |---|---|---|
-| Mac · Apple 芯片（M1/M2/M3/M4 及以后） | v3.0.1 · DMG | [官网下载页](https://gnmusic.cn/download/) |
-| Mac · Intel 芯片 | v3.0.1 · DMG | [官网下载页](https://gnmusic.cn/download/) |
-| Windows | v4.3 · EXE | [官网下载页](https://gnmusic.cn/download/) |
+| Mac · Apple 芯片（M1/M2/M3/M4 及以后） | v3.0.2 · DMG | [官网下载页](https://gnmusic.cn/download/) |
+| Mac · Intel 芯片 | v3.0.2 · DMG | [官网下载页](https://gnmusic.cn/download/) |
+| Windows 10 / 11（64 位） | v5.0.1 · EXE | [官网下载页](https://gnmusic.cn/download/) |
 
 所有安装包的下载地址都以 `https://gnmusic.cn/` 开头。版本变化见 [更新记录](https://gnmusic.cn/updates/)。
 
@@ -25,6 +25,12 @@
 5. **连接 Suno**：按软件提示登录你自己的 Suno 账号。
 
 完整步骤和截图见 [安装与使用指南](https://gnmusic.cn/guide/)，也可以看 [视频教程](https://gnmusic.cn/tutorial/)。
+
+## 安装（Windows）
+
+1. **下载**：在 [官网下载页](https://gnmusic.cn/download/) 下载 Windows 版 EXE，适用于 Windows 10、Windows 11（64 位），请勿在 Mac 上安装。
+2. **安装**：双击运行，只为当前用户安装，不需要管理员权限。如果弹出「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」。
+3. **从旧版升级**：打开新版后点「继承旧版卡密」即可沿用原来的卡密，点「导入旧版上传历史」可以带回上传记录。
 
 ## 常见问题
 
@@ -56,6 +62,8 @@
 - [Suno 怎么指定男声还是女声（Vocal Gender）](https://gnmusic.cn/help/suno-vocal-gender/)
 - [Suno 怎么去掉不想要的乐器（Exclude 排除）](https://gnmusic.cn/help/suno-exclude/)
 - [Suno v6、v6-wild、v6-mini 有什么区别，Max Mode 是什么](https://gnmusic.cn/help/suno-v6-models/)
+- [Suno 积分怎么算、什么时候刷新](https://gnmusic.cn/help/suno-credits/)
+- [Suno 一首歌最长能生成多久，Extend 续写怎么加长](https://gnmusic.cn/help/suno-extend/)
 
 全部文章见 [帮助中心](https://gnmusic.cn/help/)，更多问答见 [FAQ](https://gnmusic.cn/faq/)。
 
@@ -63,6 +71,7 @@
 
 - 风聆Studio 和 FL Studio（编曲软件）不是同一个产品。
 - 风聆Studio 和漫步者「风聆」助听器不是同一个产品。
+- 「风铃Studio」「風鈴Studio」是常见的错写，指的就是风聆Studio，官网同样是 gnmusic.cn。
 
 ## 联系
 
