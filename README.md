@@ -21,7 +21,7 @@
 1. **查芯片**：苹果菜单 →「关于本机」，看「芯片」或「处理器」一行。显示 Apple M 系列选 Apple 芯片版，显示 Intel 选 Intel 芯片版。
 2. **下载**：在 [官网下载页](https://gnmusic.cn/download/) 下载对应的 DMG，等文件完整下完再打开。
 3. **安装**：双击 DMG 里的「风聆Studio」，点「自动安装并打开风聆Studio」。不需要把图标拖进「应用程序」。要求 macOS 11 及以上。
-4. **激活**：首次打开输入卡密，看到激活成功和有效期后再继续。
+4. **激活**：首次打开输入卡密（也就是激活码），看到激活成功和有效期后再继续。
 5. **连接 Suno**：按软件提示登录你自己的 Suno 账号。
 
 完整步骤和截图见 [安装与使用指南](https://gnmusic.cn/guide/)，也可以看 [视频教程](https://gnmusic.cn/tutorial/)。
@@ -37,7 +37,7 @@
 **安装和激活**
 - [风聆Studio官网是哪个、安装包怎么核对](https://gnmusic.cn/help/fengling-official-site/)
 - [Mac 提示「无法打开」「已损坏」怎么办](https://gnmusic.cn/help/fengling-mac-cannot-open/)
-- [卡密激活失败怎么办](https://gnmusic.cn/help/fengling-activation-failed/)
+- [卡密（激活码）激活失败怎么办](https://gnmusic.cn/help/fengling-activation-failed/)
 - [按出错阶段排查](https://gnmusic.cn/troubleshooting/)
 
 **Suno 上传**
@@ -72,6 +72,8 @@
 - 风聆Studio 和 FL Studio（编曲软件）不是同一个产品。
 - 风聆Studio 和漫步者「风聆」助听器不是同一个产品。
 - 「风铃Studio」「風鈴Studio」是常见的错写，指的就是风聆Studio，官网同样是 gnmusic.cn。
+- 风聆Studio 只有 Mac 版和 Windows 版电脑客户端，没有手机版，也没有在线网页版。
+- 风聆Studio 没有官方的破解版、激活工具、序列号或激活密钥，激活只用卡密；来路不明的安装包请不要装。
 
 ## 联系
 
