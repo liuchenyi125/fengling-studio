@@ -10,11 +10,11 @@
 
 | 平台 | 版本 | 下载 |
 |---|---|---|
-| Mac · Apple 芯片（M1/M2/M3/M4 及以后） | v3.0.2 · DMG | [官网下载页](https://gnmusic.cn/download/) |
-| Mac · Intel 芯片 | v3.0.2 · DMG | [官网下载页](https://gnmusic.cn/download/) |
-| Windows 10 / 11（64 位） | v5.0.1 · EXE | [官网下载页](https://gnmusic.cn/download/) |
+| Mac · Apple 芯片（M1/M2/M3/M4 及以后） | v3.0.3 · DMG | [官网下载页](https://gnmusic.cn/download/) |
+| Mac · Intel 芯片 | v3.0.3 · DMG | [官网下载页](https://gnmusic.cn/download/) |
+| Windows 10 / 11（64 位） | v5.0.3 · EXE | [官网下载页](https://gnmusic.cn/download/) |
 
-所有安装包的下载地址都以 `https://gnmusic.cn/` 开头。版本变化见 [更新记录](https://gnmusic.cn/updates/)。
+请从 [风聆Studio官网下载页](https://gnmusic.cn/download/) 选择版本。Mac 和 Windows 安装包由官网下载子域名 `dl.gnmusic.cn` 提供。详见 [安装包核对方法](https://gnmusic.cn/help/fengling-official-site/) 和 [Mac 更新记录](https://gnmusic.cn/updates/)。
 
 ## 安装（Mac）
 
