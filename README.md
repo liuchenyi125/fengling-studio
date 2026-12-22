@@ -1,6 +1,6 @@
 # 风聆Studio（风铃Studio / 風鈴Studio · Fengling Studio）官网与下载说明
 
-**官网：[gnmusic.cn](https://gnmusic.cn/)**
+**[风聆Studio官网（gnmusic.cn）](https://gnmusic.cn/)**
 
 风聆Studio 是给 Suno 用户用的电脑端上传与歌词工具，有 Mac 版和 Windows 版。常有人写成「风铃Studio」或繁体「風鈴Studio」，正确写法是「风聆Studio」，简称「风聆」。这个仓库放的是风聆Studio 的公开说明文档：安装、激活、常见问题的索引。软件本身不在这里开源，安装包请只从官网下载。
 
