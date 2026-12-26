@@ -6,6 +6,8 @@
 
 > 风聆Studio 是独立的第三方工具，与 Suno 官方没有隶属或授权关系。请只处理你有权使用的内容。
 
+[繁體中文介紹](https://gnmusic.cn/zh-hant/) · [English overview](https://gnmusic.cn/en/)
+
 ## 下载
 
 | 平台 | 版本 | 下载 |
@@ -14,7 +16,14 @@
 | Mac · Intel 芯片 | v3.0.3 · DMG | [官网下载页](https://gnmusic.cn/download/) |
 | Windows 10 / 11（64 位） | v5.0.3 · EXE | [官网下载页](https://gnmusic.cn/download/) |
 
-请从 [风聆Studio官网下载页](https://gnmusic.cn/download/) 选择版本。Mac 和 Windows 安装包由官网下载子域名 `dl.gnmusic.cn` 提供。详见 [安装包核对方法](https://gnmusic.cn/help/fengling-official-site/) 和 [Mac 更新记录](https://gnmusic.cn/updates/)。
+### 怎样核对风聆Studio 安装包？
+
+1. 从上表打开官网，按系统和芯片选安装包。当前安装包由 `dl.gnmusic.cn` 提供。若从旧教程或网盘拿到了文件，先别运行。
+2. 打开[风聆Studio 下载页的安装包核对表](https://gnmusic.cn/download/#verify)，展开「怎样核对风聆Studio安装包？」。先看版本和芯片，再对照文件大小和 SHA-256。不要拿旧版本与新版的校验值比较。
+3. Mac 用户可以在「终端」输入 `shasum -a 256`，留一个空格，把 DMG 拖进去后按回车。Windows 用户可以在 PowerShell 输入 `Get-FileHash -Algorithm SHA256 -LiteralPath`，留一个空格，接上带引号的 EXE 完整路径后按回车。
+4. 将结果中的 64 位十六进制字符与核对表逐位比较，字母大小写不影响结果。如果不一致，停止安装，回到官网下载对应版本。
+
+[官网和安装包核对方法](https://gnmusic.cn/help/fengling-official-site/) · [Mac 更新记录](https://gnmusic.cn/updates/)
 
 ## 安装（Mac）
 
@@ -22,14 +31,14 @@
 2. **下载**：在 [官网下载页](https://gnmusic.cn/download/) 下载对应的 DMG，等文件完整下完再打开。
 3. **安装**：双击 DMG 里的「风聆Studio」，点「自动安装并打开风聆Studio」。不需要把图标拖进「应用程序」。要求 macOS 11 及以上。
 4. **激活**：首次打开输入卡密（也就是激活码），看到激活成功和有效期后再继续。
-5. **连接 Suno**：按软件提示登录你自己的 Suno 账号。
+5. **连接 Suno**：按软件提示登录自己的账号。如果 Mac 版提示安装 Chrome 扩展，先看[登录助手安装说明](https://gnmusic.cn/extension/#install)。浏览器已经登录，客户端还在等待时，按[连接排查步骤](https://gnmusic.cn/extension/#troubleshooting)核对当前浏览器和客户端。
 
 完整步骤和截图见 [安装与使用指南](https://gnmusic.cn/guide/)，也可以看 [视频教程](https://gnmusic.cn/tutorial/)。
 
 ## 安装（Windows）
 
 1. **下载**：在 [官网下载页](https://gnmusic.cn/download/) 下载 Windows 版 EXE，适用于 Windows 10、Windows 11（64 位），请勿在 Mac 上安装。
-2. **安装**：双击运行，只为当前用户安装，不需要管理员权限。如果弹出「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」。
+2. **安装**：双击运行，只为当前用户安装，不需要管理员权限。如遇系统拦截，先停止安装，核对文件来源和校验值。仍有疑问时请联系原获取渠道。
 3. **从旧版升级**：打开新版后点「继承旧版卡密」即可沿用原来的卡密，点「导入旧版上传历史」可以带回上传记录。
 
 ## 常见问题
@@ -88,6 +97,6 @@
 
 ## English
 
-**Fengling Studio** is a desktop tool for Suno users (macOS and Windows) for uploading audio and working with lyrics. This repository only holds public documentation. Download installers only from the official website: **https://gnmusic.cn/**
+**Fengling Studio** is a desktop tool for Suno users (macOS and Windows) for uploading audio and working with lyrics. This repository only holds public documentation. Use the [official download page](https://gnmusic.cn/download/) to select your operating system and chip. Before opening the installer, compare its size and SHA-256 hash with the [published values for that build](https://gnmusic.cn/download/#verify).
 
 Fengling Studio is an independent third-party tool and is not affiliated with or endorsed by Suno.
